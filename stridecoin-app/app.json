@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "StrideCoin",
+    "slug": "stridecoin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0A0A0A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.stridecoin.app",
+      "infoPlist": {
+        "NSHealthShareUsageDescription": "StrideCoin reads your step count to issue Feet \u2014 your walk-to-earn currency.",
+        "NSLocationWhenInUseUsageDescription": "StrideCoin verifies you are within your municipality's geo-fence before issuing Feet.",
+        "NSHealthUpdateUsageDescription": "StrideCoin does not write health data.",
+        "NSFaceIDUsageDescription": "StrideCoin uses Face ID to bind your wallet to your identity. One biometric, one wallet.",
+        "NSLocalAuthenticationDescription": "StrideCoin uses biometric authentication to prevent one person from earning with multiple devices."
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-health",
+        {
+          "isClinicalDataAccessEnabled": false
+        }
+      ],
+      "expo-location",
+      "expo-local-authentication",
+      "expo-camera"
+    ],
+    "scheme": "stridecoin",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
